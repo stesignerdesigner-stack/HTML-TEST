@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML TEST</title>
+</head>
+<body>
+    <h1>List one</h1>
+    <ul>
+        <li>Company
+            <ul type="circle">
+                <li>Management
+                    <ul>
+                        <li>CEO</li>
+                        <li>CTO</li>
+                    </ul>
+                </li>
+                <li>Departments
+                    <ul>
+                        <li>Development
+                            <ul>
+                                <li>Frontend</li>
+                                <li>Backend</li>
+                            </ul>
+                        </li>
+                        <li>Marketing</li>
+                    </ul>
+                </li>
+                <li>Services
+                    <ul>
+                        <li>Web Development</li>
+                        <li>Mobile Apps</li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+    </ul>
+    <h1>List two</h1>
+    <ul>
+        <li>Development
+            <ul type="circle">
+                <li>Frontend
+                    <ul type="circle">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </li>
+                <li>Backend
+                    <ul type="circle">
+                        <li>Node.js</li>
+                        <li>PHP</li>
+                        <li>Python</li>
+                    </ul>
+                </li>
+                <li>Mobile App
+                    <ul type="circle">
+                        <li>Flutter</li>
+                        <li>React Native</li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+    </ul>
+    <h1>Table</h1>
+    <table border="2" bordercolor="black" cellspacing="0">
+        <tr>
+            <th rowspan="2">Department</th>
+            <th rowspan="2">Team</th>
+            <th colspan="3">Technologies</th>
+        </tr>
+        <tr>
+            <td>Frontend</td>
+            <td>Backend</td>
+            <td>Mobile App</td>
+        </tr>
+        <tr>
+            <td rowspan="3">Development</td>
+            <td>Web Team</td>
+            <td>HTML,CSS,JS</td>
+            <td>Node.js</td>
+            <td>__</td>
+        </tr>
+        <tr>
+            <td>App Team</td>
+            <td>__</td>
+            <td>Fire Base</td>
+            <td>Flutter</td>
+        </tr>
+        <tr>
+            <td>Full Stack</td>
+            <td>React</td>
+            <td>MongoDB</td>
+            <td>React Native</td>
+        </tr>
+        <tr>
+            <td rowspan="2">Marketing</td>
+            <td>SEO TEAM</td>
+            <td colspan="3">Search engine optimization</td>
+        </tr>
+        <tr>
+            <td>Social Media</td>
+            <td colspan="3">ADS,Contents,Campagions</td>
+        </tr>
+        <tr>
+            <td>Support</td>
+            <td>Customer Care</td>
+            <td colspan="3">Live Chat & Email Support</td>
+        </tr>
+    </table>
+    <h1>Form</h1>
+    <form action="">
+        <table border="" cellspacing="0" cellpadding="8">
+            <tr>
+                <th colspan="2">Employee Registration Form</th>
+            </tr>
+            <tr>
+                <td><label>Full Name</label></td>
+                <td><input type="text" placeholder="Enter full name"></td>
+            </tr>
+            <tr>
+                <td><label>Email</label></td>
+                <td><input type="email" placeholder="Enter email"></td>
+            </tr>
+            <tr>
+                <td><label>Passwaord</label></td>
+                <td><input type="password"></td>
+            </tr>
+            <tr>
+                <td><label>Department</label></td>
+                <td><select><option>Frontend</option></select></td>
+            </tr>
+            <tr>
+                <td><label>Gender</label></td>
+                <td>
+                    <input type="radio" name="gender"><label>Male</label>
+                    <input type="radio" name="gender"><label>Female</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label>Skills</label></td>
+                <td>
+                    <input type="checkbox"><label>HTML</label>
+                    <input type="checkbox"><label>CSS</label>
+                    <input type="checkbox"><label>Java Script</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label>Message</label></td>
+                <td>
+                    <textarea></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit">
+                    <input type="reset">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+
+</html>
